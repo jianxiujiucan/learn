@@ -492,4 +492,9 @@ async function submit() {
   font-size: 0.625rem;
   text-align: center;
 }
+@media (min-width: 700px) {
+  .auth-page {
+    padding: 6.4vw 16vw;
+  }
+}
 </style>

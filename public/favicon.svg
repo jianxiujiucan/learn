@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="成长打卡">
+  <rect width="64" height="64" rx="16" fill="#e7f7dc" />
+  <g transform="translate(12 11.6) scale(1.6667)" color="#2f7b4d" fill="none" stroke-linecap="round">
+    <path d="M20 4C12 4.2 6.4 7.4 6 13c-.2 3 1.8 5.4 4.8 5.6C16.4 19 19.5 13.2 20 4Z" fill="currentColor" />
+    <path d="M4 21c1.8-6 5.5-10 11-12" stroke="currentColor" stroke-width="1.8" />
+  </g>
+</svg>

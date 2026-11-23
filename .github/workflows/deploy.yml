@@ -52,12 +52,12 @@ jobs:
 
       - name: Smoke test
         env:
-          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SITE_URL: ${{ secrets.SITE_URL || 'https://jianxiujiucan.cn' }}
         run: |
           for i in $(seq 1 10); do
-            code=$(curl -s -o /dev/null -m 5 -w '%{http_code}' "http://${SSH_HOST}/daily/api/health" || true)
+            code=$(curl -s -o /dev/null -m 8 -w '%{http_code}' "${SITE_URL}/daily/api/health" || true)
             if [ "$code" = "200" ]; then
-              echo "health check ok (attempt $i)"
+              echo "health check ok (attempt $i) -> ${SITE_URL}"
               exit 0
             fi
             sleep 3

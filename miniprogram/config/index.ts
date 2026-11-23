@@ -18,7 +18,10 @@ export default defineConfig<'webpack5'>(async (merge) => {
     plugins: [],
     defineConstants: {
       API_BASE_URL: JSON.stringify(
-        process.env.TARO_APP_API_BASE || 'http://127.0.0.1:3001',
+        process.env.TARO_APP_API_BASE ||
+          (process.env.NODE_ENV === 'development'
+            ? 'http://127.0.0.1:3001'
+            : 'https://jianxiujiucan.cn/daily'),
       ),
     },
     copy: {

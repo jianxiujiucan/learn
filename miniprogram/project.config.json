@@ -2,7 +2,7 @@
   "miniprogramRoot": "./dist",
   "projectname": "growth-checkin",
   "description": "成长打卡微信小程序",
-  "appid": "touristappid",
+  "appid": "wxb1f4237dd708638f",
   "setting": {
     "urlCheck": false,
     "es6": false,

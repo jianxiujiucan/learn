@@ -13,7 +13,7 @@ body {
   min-height: 100vh;
   color: var(--color-text);
   background: var(--color-background-outer);
-  font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
   font-size: 0.875rem;
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
@@ -69,4 +69,13 @@ p {
 
 #app {
   min-height: 100vh;
+}
+
+@media (min-width: 700px) {
+  html {
+    font-size: 2.6vw !important;
+  }
+  body {
+    font-size: 0.8rem !important;
+  }
 }
