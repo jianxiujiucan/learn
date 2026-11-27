@@ -17,11 +17,10 @@ export default defineConfig<'webpack5'>(async (merge) => {
     outputRoot: 'dist',
     plugins: [],
     defineConstants: {
+      // 默认直连线上环境；本地联调时用 TARO_APP_API_BASE 覆盖
+      // （本机 3001 常被其他项目占用，别再默认指向 127.0.0.1）
       API_BASE_URL: JSON.stringify(
-        process.env.TARO_APP_API_BASE ||
-          (process.env.NODE_ENV === 'development'
-            ? 'http://127.0.0.1:3001'
-            : 'https://jianxiujiucan.cn/daily'),
+        process.env.TARO_APP_API_BASE || 'https://jianxiujiucan.cn/daily',
       ),
     },
     copy: {

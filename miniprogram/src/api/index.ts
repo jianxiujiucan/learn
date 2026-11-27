@@ -12,7 +12,7 @@ export class ApiError extends Error {
   }
 }
 
-const FALLBACK_API_BASE = 'http://127.0.0.1:3001';
+const FALLBACK_API_BASE = 'https://jianxiujiucan.cn/daily';
 const configuredBase =
   typeof API_BASE_URL === 'string' ? API_BASE_URL.trim() : '';
 const BASE_URL = (configuredBase || FALLBACK_API_BASE).replace(/\/+$/, '');

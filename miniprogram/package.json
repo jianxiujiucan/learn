@@ -23,11 +23,12 @@
     "@tarojs/helper": "4.3.2",
     "@tarojs/plugin-framework-vue3": "4.3.2",
     "@tarojs/plugin-platform-weapp": "4.3.2",
-    "@tarojs/runtime": "4.3.2",
     "@tarojs/runner-utils": "4.3.2",
+    "@tarojs/runtime": "4.3.2",
     "@tarojs/service": "4.3.2",
     "@tarojs/shared": "4.3.2",
     "@tarojs/taro": "4.3.2",
+    "growth-checkin": "file:..",
     "vue": "^3.5.22"
   },
   "devDependencies": {
@@ -37,6 +38,7 @@
     "@tarojs/webpack5-runner": "4.3.2",
     "@types/node": "^20.14.0",
     "@types/webpack-env": "^1.18.5",
+    "@vue/babel-plugin-jsx": "^1.5.0",
     "@vue/compiler-sfc": "^3.5.22",
     "babel-preset-taro": "4.3.2",
     "css-loader": "^7.1.1",

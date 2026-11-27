@@ -3,7 +3,8 @@
 }
 
 html {
-  font-size: 4.2666667vw;
+  font-size: min(4.2666667vw, 604px);
+  // font-size: min(26.6667vw, 104px);
   background: var(--color-background-outer);
 }
 
@@ -71,11 +72,18 @@ p {
   min-height: 100vh;
 }
 
-@media (min-width: 700px) {
+@media (width >= 520px) {
   html {
-    font-size: 2.6vw !important;
+    font-size: 20px;
   }
-  body {
-    font-size: 0.8rem !important;
+  .auth-page {
+    .auth-modal {
+      width: 500px;
+      margin: 0 auto;
+    }
+  }
+  .page {
+    max-width: 4.3rem;
+    margin: 0 auto;
   }
 }
